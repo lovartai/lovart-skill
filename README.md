@@ -251,6 +251,7 @@ Available models:
 | IMAGE | `generate_image_midjourney` | Midjourney |  |
 | IMAGE | `generate_image_ideogram_v4` | Ideogram 4 |  |
 | IMAGE | `generate_image_p_image_ideogram` | Ideogram P-Image |  |
+| VIDEO | `generate_video_x` | MAGI-2 | ⭐ Premium |
 | VIDEO | `generate_video_seedance_v2_5` | Seedance 2.5 | ⭐ Premium |
 | VIDEO | `generate_video_seedance_v2_5_flash` | Seedance 2.5 Flash | ⭐ Premium |
 | VIDEO | `generate_video_seedance_v2_0` | Seedance 2.0 | ⭐ Premium |
