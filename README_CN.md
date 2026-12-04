@@ -228,7 +228,6 @@ python3 scripts/agent_skill.py chat --prompt "把这几个角色放进同一个�
 | 图片 | `generate_image_kling_v4` | Kling Image 4.0 |  |
 | 图片 | `generate_image_qwen_image3` | Qwen Image3 |  |
 | 图片 | `generate_image_qwen_image3_pro` | Qwen Image3 Pro |  |
-| 图片 | `generate_image_gpt_image_1_5` | GPT Image 1.5 |  |
 | 图片 | `generate_image_luma_uni_1` | Luma uni-1 |  |
 | 图片 | `generate_image_luma_uni_1_max` | Luma uni-1-max |  |
 | 图片 | `generate_image_flux_2_max` | Flux.2 Max |  |
