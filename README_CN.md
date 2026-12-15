@@ -242,12 +242,14 @@ python3 scripts/agent_skill.py chat --prompt "把这几个角色放进同一个�
 | 视频 | `generate_video_seedance_v2_0_fast` | Seedance 2.0 Fast | ⭐ |
 | 视频 | `generate_video_seedance_v2_0_mini` | Seedance 2.0 Mini | ⭐ |
 | 视频 | `generate_video_x` | MAGI-2 | ⭐ |
+| 视频 | `generate_video_pixverse_v7` | Pixverse v7 | ⭐ |
 | 视频 | `generate_video_wan_v4` | HappyWan | ⭐ |
 | 视频 | `generate_video_wan_v4_prime` | HappyWan-Prime | ⭐ |
 | 视频 | `generate_video_wan_v3` | Wan 3.0 | ⭐ |
 | 视频 | `generate_video_wan_v3_prime` | Wan 3.0 Prime | ⭐ |
 | 视频 | `generate_video_minimax_h3` | MiniMax H3 | ⭐ |
 | 视频 | `generate_video_minimax_h3_max` | MiniMax H3 Max | ⭐ |
+| 视频 | `generate_video_kling_v4_5` | Kling 4.5 Preview | ⭐ |
 | 视频 | `generate_video_kling_v4` | Kling 4.0 | ⭐ |
 | 视频 | `generate_video_kling_v4_flash` | Kling 4.0 Flash | ⭐ |
 | 视频 | `generate_video_kling_v3` | Kling 3.0 | ⭐ |
