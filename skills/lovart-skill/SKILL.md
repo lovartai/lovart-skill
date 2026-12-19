@@ -459,6 +459,8 @@ Available models for `--prefer-models`:
 
 | Tool name | Display name |
 |---|---|
+| `generate_video_seedance_v2_6` | Seedance 2.6 |
+| `generate_video_seedance_v2_6_flash` | Seedance 2.6 Flash |
 | `generate_video_seedance_v2_5` | Seedance 2.5 |
 | `generate_video_seedance_v2_5_flash` | Seedance 2.5 Flash |
 | `generate_video_seedance_v2_0` | Seedance 2.0 |
