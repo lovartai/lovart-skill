@@ -192,6 +192,7 @@ python3 scripts/agent_skill.py chat --prompt "このキャラクターを同じ�
 
 | カテゴリ | Tool name | 表示名 | プレミアム |
 |---|---|---|---|
+| 画像 | `generate_image_muse_v2` | Muse Image 2 |  |
 | 画像 | `generate_image_gpt_image_2_6_flare` | GPT Image 2.6 Flare Auto |  |
 | 画像 | `generate_image_gpt_image_2_6_flare_low` | GPT Image 2.6 Flare Low |  |
 | 画像 | `generate_image_gpt_image_2_6_flare_medium` | GPT Image 2.6 Flare Medium |  |
@@ -240,6 +241,7 @@ python3 scripts/agent_skill.py chat --prompt "このキャラクターを同じ�
 | 画像 | `generate_image_midjourney` | Midjourney |  |
 | 画像 | `generate_image_ideogram_v4` | Ideogram 4 |  |
 | 画像 | `generate_image_p_image_ideogram` | Ideogram P-Image |  |
+| 動画 | `generate_video_muse_v2` | Muse Video 2 | ⭐ |
 | 動画 | `generate_video_seedance_v2_6` | Seedance 2.6 | ⭐ |
 | 動画 | `generate_video_seedance_v2_6_flash` | Seedance 2.6 Flash | ⭐ |
 | 動画 | `generate_video_seedance_v2_5` | Seedance 2.5 | ⭐ |

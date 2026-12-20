@@ -406,6 +406,7 @@ Available models for `--prefer-models`:
 
 | Tool name | Display name |
 |---|---|
+| `generate_image_muse_v2` | Muse Image 2 |
 | `generate_image_gpt_image_2_6_flare` | GPT Image 2.6 Flare Auto |
 | `generate_image_gpt_image_2_6_flare_low` | GPT Image 2.6 Flare Low |
 | `generate_image_gpt_image_2_6_flare_medium` | GPT Image 2.6 Flare Medium |
@@ -459,6 +460,7 @@ Available models for `--prefer-models`:
 
 | Tool name | Display name |
 |---|---|
+| `generate_video_muse_v2` | Muse Video 2 |
 | `generate_video_seedance_v2_6` | Seedance 2.6 |
 | `generate_video_seedance_v2_6_flash` | Seedance 2.6 Flash |
 | `generate_video_seedance_v2_5` | Seedance 2.5 |

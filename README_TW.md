@@ -188,6 +188,7 @@ python3 scripts/agent_skill.py chat --prompt "把這幾個角色放進同一個�
 
 | 類別 | Tool name | 顯示名 | 會員專屬 |
 |---|---|---|---|
+| 圖片 | `generate_image_muse_v2` | Muse Image 2 |  |
 | 圖片 | `generate_image_gpt_image_2_6_flare` | GPT Image 2.6 Flare Auto |  |
 | 圖片 | `generate_image_gpt_image_2_6_flare_low` | GPT Image 2.6 Flare Low |  |
 | 圖片 | `generate_image_gpt_image_2_6_flare_medium` | GPT Image 2.6 Flare Medium |  |
@@ -236,6 +237,7 @@ python3 scripts/agent_skill.py chat --prompt "把這幾個角色放進同一個�
 | 圖片 | `generate_image_midjourney` | Midjourney |  |
 | 圖片 | `generate_image_ideogram_v4` | Ideogram 4 |  |
 | 圖片 | `generate_image_p_image_ideogram` | Ideogram P-Image |  |
+| 影片 | `generate_video_muse_v2` | Muse Video 2 | ⭐ |
 | 影片 | `generate_video_seedance_v2_6` | Seedance 2.6 | ⭐ |
 | 影片 | `generate_video_seedance_v2_6_flash` | Seedance 2.6 Flash | ⭐ |
 | 影片 | `generate_video_seedance_v2_5` | Seedance 2.5 | ⭐ |

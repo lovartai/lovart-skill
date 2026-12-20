@@ -203,6 +203,7 @@ Available models:
 
 | Category | Tool name | Display name | Premium |
 |---|---|---|---|
+| IMAGE | `generate_image_muse_v2` | Muse Image 2 |  |
 | IMAGE | `generate_image_gpt_image_2_6_flare` | GPT Image 2.6 Flare Auto |  |
 | IMAGE | `generate_image_gpt_image_2_6_flare_low` | GPT Image 2.6 Flare Low |  |
 | IMAGE | `generate_image_gpt_image_2_6_flare_medium` | GPT Image 2.6 Flare Medium |  |
@@ -251,6 +252,7 @@ Available models:
 | IMAGE | `generate_image_midjourney` | Midjourney |  |
 | IMAGE | `generate_image_ideogram_v4` | Ideogram 4 |  |
 | IMAGE | `generate_image_p_image_ideogram` | Ideogram P-Image |  |
+| VIDEO | `generate_video_muse_v2` | Muse Video 2 | ⭐ Premium |
 | VIDEO | `generate_video_seedance_v2_6` | Seedance 2.6 | ⭐ Premium |
 | VIDEO | `generate_video_seedance_v2_6_flash` | Seedance 2.6 Flash | ⭐ Premium |
 | VIDEO | `generate_video_seedance_v2_5` | Seedance 2.5 | ⭐ Premium |
