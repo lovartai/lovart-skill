@@ -234,8 +234,6 @@ python3 scripts/agent_skill.py chat --prompt "このキャラクターを同じ�
 | 画像 | `generate_image_kling_v4` | Kling Image 4.0 |  |
 | 画像 | `generate_image_qwen_image3` | Qwen Image3 |  |
 | 画像 | `generate_image_qwen_image3_pro` | Qwen Image3 Pro |  |
-| 画像 | `generate_image_luma_uni_1` | Luma uni-1 |  |
-| 画像 | `generate_image_luma_uni_1_max` | Luma uni-1-max |  |
 | 画像 | `generate_image_flux_2_max` | Flux.2 Max |  |
 | 画像 | `generate_image_flux_2_pro` | Flux.2 Pro |  |
 | 画像 | `generate_image_midjourney` | Midjourney |  |
@@ -249,6 +247,7 @@ python3 scripts/agent_skill.py chat --prompt "このキャラクターを同じ�
 | 動画 | `generate_video_seedance_v2_0` | Seedance 2.0 | ⭐ |
 | 動画 | `generate_video_seedance_v2_0_fast` | Seedance 2.0 Fast | ⭐ |
 | 動画 | `generate_video_seedance_v2_0_mini` | Seedance 2.0 Mini | ⭐ |
+| 動画 | `generate_video_magi_2_5` | MAGI-2.5 | ⭐ |
 | 動画 | `generate_video_x` | MAGI-2 | ⭐ |
 | 動画 | `generate_video_pixverse_v7` | Pixverse v7 | ⭐ |
 | 動画 | `generate_video_wan_v4` | HappyWan | ⭐ |
