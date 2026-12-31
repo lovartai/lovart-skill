@@ -446,6 +446,7 @@ Available models for `--prefer-models`:
 | `generate_image_minimax_h3` | MiniMax H3 Image |
 | `generate_image_minimax_h3_highspeed` | Minimax h3 highspeed |
 | `generate_image_kling_v4` | Kling Image 4.0 |
+| `generate_image_qwen_image3_5` | Qwen Image3.5 |
 | `generate_image_qwen_image3` | Qwen Image3 |
 | `generate_image_qwen_image3_pro` | Qwen Image3 Pro |
 | `generate_image_flux_2_max` | Flux.2 Max |

@@ -232,6 +232,7 @@ python3 scripts/agent_skill.py chat --prompt "このキャラクターを同じ�
 | 画像 | `generate_image_minimax_h3` | MiniMax H3 Image |  |
 | 画像 | `generate_image_minimax_h3_highspeed` | Minimax h3 highspeed | ⭐ |
 | 画像 | `generate_image_kling_v4` | Kling Image 4.0 |  |
+| 画像 | `generate_image_qwen_image3_5` | Qwen Image3.5 |  |
 | 画像 | `generate_image_qwen_image3` | Qwen Image3 |  |
 | 画像 | `generate_image_qwen_image3_pro` | Qwen Image3 Pro |  |
 | 画像 | `generate_image_flux_2_max` | Flux.2 Max |  |
